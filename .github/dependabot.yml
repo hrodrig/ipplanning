@@ -1,0 +1,34 @@
+# Git-flow: Dependabot opens a new branch and a PR into develop (never directly into main).
+# Security and version updates for each ecosystem use the same target-branch.
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Caracas
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - ruby
+    # One PR per bump (new branch each time). Drop groups if you prefer bulk updates.
+    # groups:
+    #   bundler:
+    #     patterns:
+    #       - "*"
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Caracas
+    open-pull-requests-limit: 5
+    labels:
+      - dependencies
+      - github-actions
