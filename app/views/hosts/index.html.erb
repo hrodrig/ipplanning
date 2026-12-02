@@ -42,7 +42,7 @@
                   </div>
                 </td>
                 <td class="px-5 py-4 text-sm text-gray-900"><%= host_linked_ip_addresses_markup(host) %></td>
-                <td class="px-5 py-4 text-sm text-gray-600"><%= host.description.html_safe %></td>
+                <td class="px-5 py-4 text-sm text-gray-600"><%= sanitize(host.description) %></td>
               </tr>
               <% i += 1 %>
             <% end %>

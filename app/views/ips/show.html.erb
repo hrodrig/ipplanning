@@ -54,7 +54,7 @@
       <div class="px-5 py-4 sm:grid sm:grid-cols-3 sm:gap-4">
         <dt class="text-sm font-medium text-gray-700"><%= t("description") %></dt>
         <dd class="mt-1 text-sm text-gray-900 sm:col-span-2 sm:mt-0">
-          <% if @ip.host.present? %><%= @ip.host.description.html_safe %><% end %>
+          <% if @ip.host.present? %><%= sanitize(@ip.host.description) %><% end %>
         </dd>
       </div>
       <div class="px-5 py-4 sm:grid sm:grid-cols-3 sm:gap-4">
