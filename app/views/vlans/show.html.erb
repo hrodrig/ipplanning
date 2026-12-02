@@ -46,7 +46,7 @@
       <% if @vlan.notes.present? %>
         <div class="px-5 py-4 sm:grid sm:grid-cols-3 sm:gap-4">
           <dt class="text-sm font-medium text-gray-700"><%= t("notes") %></dt>
-          <dd class="mt-1 text-sm leading-relaxed text-gray-900 sm:col-span-2 sm:mt-0"><%= @vlan.notes.html_safe %></dd>
+          <dd class="mt-1 text-sm leading-relaxed text-gray-900 sm:col-span-2 sm:mt-0"><%= sanitize(@vlan.notes) %></dd>
         </div>
       <% end %>
     </dl>
@@ -136,7 +136,7 @@
                 <% end %>
               </td>
               <td class="px-5 py-4 text-sm text-gray-600">
-                <% if ip.host.present? %><%= ip.host.description.html_safe %><% end %>
+                <% if ip.host.present? %><%= sanitize(ip.host.description) %><% end %>
               </td>
               <td class="whitespace-nowrap px-3 py-4 text-right align-top">
                 <%= link_to ip_path(ip, from_vlan: @vlan.id),

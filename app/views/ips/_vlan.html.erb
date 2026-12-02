@@ -5,7 +5,7 @@
     <li><span class="font-semibold text-gray-700"><%= t("network") %> / <%= t("netmask") %> / <%= t("gateway") %>:</span> <span class="font-mono text-gray-900"><%= vlan.network %> / <%= vlan.netmask.to_s %> / <%= vlan.gateway %></span></li>
     <li><span class="font-semibold text-gray-700"><%= t("ips_assigned") %> / <%= t("ips_used") %>:</span> <span class="text-gray-900"><%= vlan.ips.count.to_s %> / <%= vlan.used_ips %></span></li>
     <li><span class="font-semibold text-gray-700"><%= t("include_in_etc_hosts") %>:</span> <%= get_icon vlan.include_in_etc_hosts %></li>
-    <% if vlan.notes.present? %><li><span class="font-semibold text-gray-700"><%= t("notes") %>:</span> <span class="text-gray-900"><%= vlan.notes.html_safe %></span></li><% end %>
+    <% if vlan.notes.present? %><li><span class="font-semibold text-gray-700"><%= t("notes") %>:</span> <span class="text-gray-900"><%= sanitize(vlan.notes) %></span></li><% end %>
   </ul>
 <% end %>
 

@@ -172,7 +172,7 @@
 
       <footer class="mt-auto border-t border-gray-200 bg-white py-4 dark:border-gray-800 dark:bg-gray-900">
         <div class="mx-auto max-w-7xl px-4 text-center text-sm text-gray-500 dark:text-gray-400 sm:px-6 lg:px-8">
-          <%= Setting.find_by_name('Footer')&.value&.html_safe || "&copy; 2024 IPPLANNING".html_safe %>
+          <%= sanitize(Setting.find_by_name('Footer')&.value.presence || "&copy; 2024 IPPLANNING") %>
         </div>
       </footer>
     </div>

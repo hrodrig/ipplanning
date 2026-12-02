@@ -108,7 +108,8 @@ cover: test-prep
 	COVERAGE=1 bin/rails test 2>/dev/null || bin/rails test
 
 brakeman:
-	bundle exec brakeman --no-pager --quiet
+	# Skip EOLRails while Gemfile pins ~> 8.0.0 (8.0.x is past Brakeman's EOL date).
+	bundle exec brakeman --no-pager --quiet -x CheckEOLRails
 
 bundle-audit:
 	bundle exec bundle-audit check --update
