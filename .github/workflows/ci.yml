@@ -13,7 +13,9 @@ on:
 jobs:
   test:
     name: Rails test (MySQL)
-    runs-on: ubuntu-latest
+    # Pin 24.04: ubuntu-latest (26.04) only ships the latest 3.3.x patch for setup-ruby,
+    # so exact .ruby-version 3.3.0 is unavailable there.
+    runs-on: ubuntu-24.04
     services:
       mysql:
         image: mysql:8.0
