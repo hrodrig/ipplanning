@@ -4,7 +4,7 @@
   <img src="app/assets/images/ipplanning-login.png" alt="IPPLANNING sign-in" width="100%" style="border-radius: 10px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);">
 </p>
 
-[![Version](https://img.shields.io/badge/version-0.9.2-blue.svg)](https://github.com/hrodrig/ipplanning/releases)
+[![Version](https://img.shields.io/badge/version-0.9.3-blue.svg)](https://github.com/hrodrig/ipplanning/releases)
 [![Release](https://img.shields.io/github/v/release/hrodrig/ipplanning?sort=semver)](https://github.com/hrodrig/ipplanning/releases)
 [![License](https://img.shields.io/github/license/hrodrig/ipplanning)](https://github.com/hrodrig/ipplanning/blob/main/LICENSE)
 ![Rails Version](https://img.shields.io/badge/Rails-8.0-red)
